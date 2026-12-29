@@ -1,0 +1,20 @@
+[
+ {
+  "problem": "margin",
+  "solver": "gurobi",
+  "status": "solved",
+  "cost": 1326197.45011,
+  "bound": 1326129.883675,
+  "seconds": 35.1,
+  "check": true
+ },
+ {
+  "problem": "margin",
+  "solver": "cplex",
+  "status": "solved",
+  "cost": 1327139.813029,
+  "bound": null,
+  "seconds": 29.5,
+  "check": true
+ }
+]

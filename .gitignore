@@ -1,0 +1,4 @@
+__pycache__/
+results/work/*.dat
+results/work/*.log
+results/work/*.run

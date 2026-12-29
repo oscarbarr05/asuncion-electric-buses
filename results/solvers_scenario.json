@@ -1,0 +1,20 @@
+[
+ {
+  "problem": "scenario",
+  "solver": "gurobi",
+  "status": "solved",
+  "cost": 1139219.370493,
+  "bound": 1139217.976109,
+  "seconds": 10.4,
+  "check": true
+ },
+ {
+  "problem": "scenario",
+  "solver": "cplex",
+  "status": "limit",
+  "cost": 1139219.370493,
+  "bound": null,
+  "seconds": 42.9,
+  "check": true
+ }
+]

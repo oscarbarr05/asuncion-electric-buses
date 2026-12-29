@@ -1,0 +1,20 @@
+[
+ {
+  "problem": "average",
+  "solver": "gurobi",
+  "status": "solved",
+  "cost": 1137236.017228,
+  "bound": 1137236.017228,
+  "seconds": 19.5,
+  "check": true
+ },
+ {
+  "problem": "average",
+  "solver": "cplex",
+  "status": "solved",
+  "cost": 1138105.851945,
+  "bound": null,
+  "seconds": 38.9,
+  "check": true
+ }
+]

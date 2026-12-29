@@ -1,0 +1,20 @@
+{
+ "rule - scenario": {
+  "mean": 12858.78334541005,
+  "half": 1570.5568179457566,
+  "positive": 33,
+  "months": 33
+ },
+ "rule - margin": {
+  "mean": 13624.938445806976,
+  "half": 740.9962742360905,
+  "positive": 33,
+  "months": 33
+ },
+ "scenario - margin": {
+  "mean": 766.1551003969261,
+  "half": 1447.9293992584478,
+  "positive": 20,
+  "months": 33
+ }
+}

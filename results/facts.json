@@ -1,0 +1,21 @@
+{
+ "charges": 154,
+ "two_chargers": 79,
+ "max_kw": 275,
+ "in_expensive_hours": 38,
+ "km_min": 56.2,
+ "km_max": 170.8,
+ "spare_minutes": {
+  "S": 192,
+  "P": 87
+ },
+ "start": {
+  "S": 15,
+  "P": 12
+ },
+ "change_line": 24,
+ "by_terminal": {
+  "S": 77,
+  "P": 77
+ }
+}
